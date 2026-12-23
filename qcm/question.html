@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="question.css">
+</head>
+<body>
+    <div class="q1 ">
+      <div class="reponse" id="rep" hidden>
+            <h2>Merci d'avoir complété le quiz !</h2>
+            <p> Voici vos trois traits de personnalité les plus apparents:</p>
+                🥇<span id="premier"></span> avec <span id="p1"></span> points<br>
+                    🥈<span id="second"></span> avec <span id="p2"></span> points<br>
+                    🥉<span id="troisieme"></span> avec <span id="p3"></span> points<br>
+                <p>
+                    Votre trait de personnalité le moins évident est: <span id="dernier"></span> avec <span id="p4"></span> points. Bien qu'il soit moins apparent, il a tout autant de valeur. En travaillant sur cet aspect, vous pourriez découvrir des opportunités pour grandir et vous épanouir encore davantage.
+                    Continuez à explorer et à vous développer. Vous êtes sur la bonne voie pour mieux vous comprendre et améliorer vos interactions avec les autres !
+                </p>
+                <a href="question.html" class="boutton"><button>rejouer</button></a>
+      </div>
+        <div class="question" id="question">
+            <div class="q">
+                <h2 id="vide">Q1 Je suis une personne généreuse qui donne et/ou prête souvent de l'argent à autrui.</h2>
+            </div>
+            
+            <div  class="cache" hidden>
+                <p id="ok" ></p> 
+                <p id="c"></p>
+                <p id="d"></p>
+                <p id="e"></p>
+                <p id="f"></p>
+                <p id="g"></p>
+                <p id="h"></p>
+                <p id="i"></p>
+                <p id="j"></p>
+                <p id="lany"></p>
+                <button onclick="afficher()">afficher</button>      
+
+            </div>
+            <center>
+                <label >
+                    <div class="mm">
+                        <input type="radio" name="ok" id="tda" value="1" >😡 totalement en désaccord
+                    </div>
+                </label>
+            
+                <label>
+                    <div class="mm">
+                        <input type="radio" name="ok" id="da" value="2" >😒 désaccord
+                    </div>
+                </label>
+
+                <label>
+                <div class="mm">
+                    <input type="radio" name="ok" id="ne" value="3" >😐 neutre
+                </div>
+                </label>
+            
+            <label>
+                <div class="mm">
+                    <input type="radio" name="ok" id="ea" value="4" >😁 en accord
+                
+                </div>
+            </label>
+            
+            <label>
+                <div class="mm">
+                        <input type="radio" name="ok" id="tea" value="5" >🤩 totalement en accord
+                </div>
+            </label>
+        </center>
+           <button type="submit" value="ok" onclick="get()">Suivante 👉</button>            
+        </div>
+        
+    </div> 
+
+    <script src="question.js"></script>
+</body>
+</html>

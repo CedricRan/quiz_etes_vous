@@ -1,0 +1,139 @@
+body{
+    background-color: rgba(255, 228, 196, 0.529);
+    text-align: center;
+    transition: background-image 0.5s ease-in-out;
+}
+
+*{
+    margin: 0;
+    list-style: none;
+}
+li{
+    font-weight: bolder;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    
+    font-style: italic;
+}
+.q1{
+    display: flex;
+    justify-content: center;
+    
+}
+h2{
+    color: white;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+    padding-bottom: 20px;
+
+}
+
+.question{
+    margin-top: 100px;
+    padding-top: 50px;
+    backdrop-filter: blur(7px);
+    box-shadow: 5px 5px 20px ;
+    border-radius: 20px;
+    padding: 50px 50px 50px 50px;
+    width: 1000px;
+    background-color:#392989;
+    height: 520px;    
+}
+
+input{
+    width: 50px;
+    height: 30px;
+}
+
+.mm{
+    margin: 15px;
+    font-size: 20px;
+    font-weight: 200;
+    border-radius: 50px;
+    justify-content: center;
+    background-color: white;
+    color: #392989;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+    padding: 15px;
+    width: 750px;
+    transition: 1s;    
+}
+
+input{
+    display: none;
+    text-align: center;
+}
+
+input:checked + .mm{
+    background-color: #d22323;
+    
+}
+
+.mm:hover{
+    transform: scale(1.03);
+    transition: 1s;
+    background-color: rgb(255, 182, 122);
+}
+
+.mm:focus,.mm:active{
+    background-color: red;
+}
+
+.q{
+    height: 80px;
+}
+
+button{
+    font-family: cursive;
+    margin-top: 20px;
+    width: 50%;
+    height: 50px;
+    background-color: rgb(244, 121, 21);
+    border:5px solid rgb(255, 182, 122);
+    border-radius: 50px;
+    font-size: 30px;
+    color: rgb(255, 255, 255);
+    transition: 1s;
+}
+
+button:hover{
+    transform: scale(1.07);
+    color: white;
+}
+
+button:active{
+    background-color:rgb(203, 101, 17) ;
+}
+
+.reponse{
+    width: 500px;
+    margin-top: 50px;
+    padding: 50px ;
+    font-size: 22px;
+    /* height: 670px;? */
+    font-family: cursive;
+    box-shadow: 1px 1px 30px rgb(231, 229, 229);
+    border-radius: 10px;
+    background-color: rgb(162, 173, 200);
+    text-overflow: unset;
+    animation: mipotra 2s;
+}
+
+h1{
+    color: rgb(164, 13, 13);
+    padding-bottom: 20px;
+}
+
+span{
+    color: rgb(24, 24, 121);
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 1000;
+}
+@keyframes mipotra {
+    from{
+        opacity: 0;
+    }
+    to{
+        opacity: 1;
+    }
+}

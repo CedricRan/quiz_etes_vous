@@ -1,0 +1,144 @@
+*{
+    margin: 0;
+    font-family: cursive;
+}
+
+h3{
+    font-size: 30px;
+}
+body{
+    width: 100%;
+    height: 100%;
+    background-image: url(login.jpg);
+    background-size: cover;
+}
+.container{
+    display: flex;
+    overflow: hidden;
+    justify-content: space-around;
+    margin-top: 10px;
+    padding-top: 160px;
+    padding-bottom: 100px;
+}
+.style{
+    padding: 50px 50px 50px 50px;
+    box-shadow: 5px 5px 100px rgb(54, 51, 51);
+    border-radius: 30px;
+    backdrop-filter: blur(5px);
+    width: 350px;
+    height: 400px;
+}
+
+.mail{
+    width: 85%;
+    height: 50px;
+    background-color:white;
+    margin: 25px;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+
+}
+.mail i{
+    flex: 1;
+    text-align: center;
+    color:black;
+    font-size: 15px;
+}
+
+.mail input{
+    flex: 5;
+    background: none;
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 15px;
+    font-weight: 600;
+    color: black;
+    padding: 0px 5px 0 0px;
+
+}
+.num{
+    width: 85%;
+    height: 50px;
+    background-color:white;
+    margin: 25px;
+
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+}
+
+.num i{
+    flex: 1;
+    text-align: center;
+    color:black;
+    font-size: 15px;
+}
+
+.num input{
+    flex: 5;
+    background: none;
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 15px;
+    font-weight: 600;
+    color: black;
+    padding: 0px 5px 0 0px;
+
+}
+
+.nom{
+    width: 85%;
+    height: 50px;
+    background-color:white;
+    margin: 25px;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    margin-top: 40px;
+}
+
+.nom i{
+    flex: 1;
+    text-align: center;
+    color:black;
+    font-size: 15px;
+}
+
+.nom input{
+    flex: 5;
+    background: none;
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 15px;
+    font-weight: 600;
+    color: black;
+    padding: 0px 5px 0 0px;
+}
+
+#btn{
+    margin-top: 40px;
+    background: rgb(12, 153, 204);;
+    color: white;
+    width: 85%;
+    height: 50px;
+    border-radius: 5px;
+    font-size: 25px;
+    color: black;
+    border: 4px solid rgb(76, 161, 192) ;
+    box-shadow: 1px 1px 40px white;
+    transition: 1s;
+}
+
+#btn:hover{
+    color: white;
+}
+
+#btn:active{
+    transform: scale(2);
+    color: white;
+    transition: 1s;
+}
